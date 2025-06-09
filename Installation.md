@@ -24,7 +24,7 @@ Diese Anleitung zeigt dir, wie du **ETStats Web** auf einem eigenen Webserver in
 Lade dir das Repository herunter oder klone es:
 
 ```bash
-git clone https://github.com/dein-benutzername/etstats-web.git
+git clone https://github.com/wahke/etstats.git
 ```
 
 ### 2. Auf den Webserver hochladen
